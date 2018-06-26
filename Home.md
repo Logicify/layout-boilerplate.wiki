@@ -2,12 +2,14 @@
 
 Bellow are some tips to follow.
 
-##Favicon
+
+## Favicon
 Use [Favicon generator](https://realfavicongenerator.net/) or similar service to generate icons for devices.
 
 **iOS devices request apple-touch icons in root directory creating unnecessary 404 responses.**
 
-##Fonts
+
+## Fonts
 Create @font-face rules according to project browser support.
 
 Optimal rule is:
